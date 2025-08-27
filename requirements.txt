@@ -1,0 +1,17 @@
+# Requirements for FastAPI Chatbot project
+# This file is used to install the necessary packages for the FastAPI chatbot application.
+
+# Python 
+python-dotenv
+absl-py
+asyncio
+
+# FastAPI and WebSocket support
+fastapi
+uvicorn[standard]
+websockets
+
+# Google Cloud and Vertex AI
+vertexai
+google-cloud-aiplatform
+google-adk==1.6.1
